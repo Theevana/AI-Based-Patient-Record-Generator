@@ -1,0 +1,26 @@
+# Ignore Python wheel files
+*.whl
+
+# Virtual environments
+.venv/
+cam_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+dataset/
+
+# Captured images
+camera_images/
+
+# Research files
+*.pdf
+*.pptx
+
+# VS Code
+.vscode/
+
+# Windows files
+Thumbs.db
